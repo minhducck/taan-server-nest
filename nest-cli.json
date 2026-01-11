@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/nest-game-server/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/nest-game-server/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/nest-game-server",
+  "projects": {
+    "login-server": {
+      "type": "application",
+      "root": "apps/login-server",
+      "entryFile": "main",
+      "sourceRoot": "apps/login-server/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/login-server/tsconfig.app.json"
+      }
+    },
+    "nest-game-server": {
+      "type": "application",
+      "root": "apps/nest-game-server",
+      "entryFile": "main",
+      "sourceRoot": "apps/nest-game-server/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/nest-game-server/tsconfig.app.json"
+      }
+    }
+  }
+}
